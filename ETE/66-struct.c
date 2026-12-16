@@ -10,10 +10,10 @@ struct Student
 int main()
 {
     struct Student s[5];
-    int i, max = 0;
+    int max = 0;
 
     // Input student details
-    for (i = 0; i < 5; i++)
+    for (int i = 0; i < 5; i++)
     {
         printf("Enter roll, name and marks: ");
         scanf("%d %s %f", &s[i].roll,
@@ -23,16 +23,16 @@ int main()
     // Display student details
     printf("\nStudent Details:\n");
 
-    for (i = 0; i < 5; i++)
+    for (int i = 0; i < 5; i++)
     {
         printf("%d %s %.2f\n",
                s[i].roll, s[i].name, s[i].marks);
     }
 
     // Find highest marks
-    for (i = 1; i < 5; i++)
+    for (int i = 1; i < 5; i++)
     {
-        if (s[i].marks > s[max].marks)
+        if (s[i].marks > s[max].marks)//! focus here
             max = i;
     }
 
